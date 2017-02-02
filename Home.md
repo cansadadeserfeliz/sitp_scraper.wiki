@@ -5,7 +5,7 @@
 ```json
 {
     "chat": {
-       "all_members_are_administrators": True, 
+       "all_members_are_administrators": true, 
         "id": -182731615, 
         "title": "DevTeam", 
         "type": "group"
