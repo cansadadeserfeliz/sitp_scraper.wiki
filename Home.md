@@ -13,7 +13,7 @@
     "date": 1486045230, 
     "from": {
         "first_name": "Pepito", 
-       "id": 111177221, 
+        "id": 111177221, 
         "last_name": "Perez"
     }, 
     "left_chat_member": {
