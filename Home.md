@@ -1,6 +1,6 @@
 ## Telegram bot Payload
 
-### User felt chat group
+### User left chat group
 
 ```json
 {
