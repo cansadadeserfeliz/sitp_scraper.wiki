@@ -29,3 +29,7 @@
     "message_id": 69
 }
 ```
+
+## Emoji
+
+Codes: http://apps.timwhitlock.info/emoji/tables/unicode
